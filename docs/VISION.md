@@ -28,20 +28,20 @@ for every interpretation. Direct interpretation from SHAPES remains
 architecturally admissible unless a specific interpretation contract states
 otherwise.
 
-## Independent projects
+## Unified ASHES project
 
-ASHES owns the agnostic SHAPES and Tensor View/STR substrate. PETRA remains an
-independent active interpretation project with its own semantic authority and
-release lifecycle, packaged separately as `petra-interpretation` in this
-repository. SHAPES does not depend on PETRA.
+ASHES brings the agnostic SHAPES and Tensor View/STR substrate and the PETRA
+interpretation component under one research and software project identity.
+
+PETRA retains its own semantic authority and is independently packaged as
+`petra-interpretation`. SHAPES does not depend on PETRA.
 
 COLLATZ is retired from the active programme; its historical research and
 mathematical results are preserved without an active runtime package. STE
-remains a separate research consumer, with no transfer of interpretation
-semantics into SHAPES or PETRA. Shared repository location does not establish
-shared project ownership.
+remains a separate research consumer, and Resolver remains a structural
+satellite. Neither acquires ownership of SHAPES or PETRA semantics.
 
-See `docs/architecture/0002-project-ownership-boundaries.md`.
+See `docs/architecture/0003-unified-ashes-project.md`.
 
 ## Foundational separation
 

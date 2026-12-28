@@ -1,13 +1,17 @@
 
-# Agnostic SHAPES Core
+# ASHES — Agnostic SHAPES Core
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23161215.svg)](https://doi.org/10.5281/zenodo.23161215)
 
-**ASHES** is the informal nickname for the Agnostic SHAPES Core project.
+**ASHES** is the unified research and software project bringing together
+the interpretation-agnostic SHAPES structural core, Tensor View/STR,
+and the PETRA interpretation component.
 
-This repository hosts the interpretation-agnostic SHAPES structural core
-together with maintained pluggable interpretation layers and structural
-satellites.
+Its shared research identity does not merge their semantic contracts or
+distribution boundaries. The repository also hosts structural satellites
+and preserves the historical PET and PETRA research lineage.
+
+See [ADR 0003](docs/architecture/0003-unified-ashes-project.md).
 
 Its architecture is:
 
@@ -32,22 +36,25 @@ Other future interpretation layers may depend directly on SHAPES without dependi
 
 ## Distribution packages
 
-ASHES and PETRA are independently packaged in this repository.
+The SHAPES core and PETRA are independently packaged within ASHES.
 
 COLLATZ is retired from the active programme. Its package and CI entries have
-been removed; historical research and release-candidate documentation remain
-preserved. PETRA remains active and independent.
+been removed; historical research and release documentation remain preserved.
 
-Install the SHAPES structural core:
+Published GitHub artifacts:
+
+- [ASHES core 4.0.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.0)
+- [PETRA 0.1.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/petra-v0.1.0)
+
+Check the [GitHub releases](https://github.com/gcomneno/agnostic-shapes-core/releases)
+and the intended package index for actual artifact availability.
+
+For the coordinated 4.0.1 release, the corresponding PyPI installation
+commands, once those artifacts are available, are:
 
 ```bash
-pip install agnostic-shapes-core
-```
-
-Install PETRA, which depends on a compatible ASHES release:
-
-```bash
-pip install petra-interpretation
+python -m pip install agnostic-shapes-core==4.0.1
+python -m pip install petra-interpretation==0.1.1
 ```
 
 For development from this repository:
@@ -57,9 +64,11 @@ pip install -e ".[dev]"
 pip install -e ./packages/petra
 ```
 
-ASHES 4.0.0 and PETRA 0.1.0 are candidate distribution versions.
-Their publication as independent releases is governed by
-[`docs/releases/independent-distributions.md`](docs/releases/independent-distributions.md).
+ASHES 4.0.0 and PETRA 0.1.0 have published GitHub release artifacts.
+The coordinated ASHES 4.0.1 release distribution versions are core 4.0.1 and PETRA 0.1.1.
+
+See the [coordinated release contract](docs/releases/ashes-v4.0.1.md)
+and the [historical distribution contract](docs/releases/independent-distributions.md).
 
 A package version declared in source metadata does not prove that
 the corresponding artifact is published on a package index.
@@ -248,6 +257,10 @@ Historical release terminology is intentionally preserved.
 - `v2.1.0`, released on 2026-10-03, promoted the agnostic carrier and intrinsic `ADD` / `REMOVE` theory while retaining the existing PETRA runtime representation and compatibility surfaces.
 
 The SHAPES/PETRA separation is a later architectural boundary and must not rewrite the meaning of already-published releases.
+
+## Reproducible research
+
+Read the [ASHES morphology and geometry dossier](docs/research/experiments/ashes-common-geometric-realizations.md) and reproduce its five experimental phases in the [portable research laboratory](tools/research/ashes_morphology/README.md).
 
 ## Historical and research material
 
