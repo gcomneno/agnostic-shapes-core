@@ -1,4 +1,4 @@
-# PETRA Documentation
+# ASHES Documentation
 
 ## Read this first
 
@@ -27,6 +27,8 @@ The specification is the only normative source.
   explicit PETRA LRPE interpretation.
 
 ## Historical and research material
+
+- [Morphological equivalence and common geometric realizations](research/experiments/ashes-common-geometric-realizations.md) — qualified non-normative research with complete portable replay.
 
 The repository still contains documents produced during PET, PET/PEG 2.0,
 and PET-Metrics development.

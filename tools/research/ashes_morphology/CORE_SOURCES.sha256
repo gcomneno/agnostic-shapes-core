@@ -1,0 +1,5 @@
+d709e9fc3e93a70e722eb76260a46aefe34d3ba7fa2c271fa5e4012da792412f  docs/reference/SPEC.md
+bddb877c7fb43834de2c4cae046907327e06d8cd7bc4e35bb4c1ce531eb8c925  src/shapes/__init__.py
+fbcfe151378514ccfac57c81abd6105f18ddf8b4adbb50776d5b373e6c7451b4  src/shapes/core.py
+d61cb1c91779f2f9fefd341b8d2a01db02d23e16e1d098eea0bd740a2d20d264  src/tensor_view/__init__.py
+06cffb3b6eaed9a0c0de3b341349e1726cdaf6041b6fbe87e6fe67f151095023  src/tensor_view/core.py

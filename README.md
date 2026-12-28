@@ -252,6 +252,10 @@ Historical release terminology is intentionally preserved.
 
 The SHAPES/PETRA separation is a later architectural boundary and must not rewrite the meaning of already-published releases.
 
+## Reproducible research
+
+Read the [ASHES morphology and geometry dossier](docs/research/experiments/ashes-common-geometric-realizations.md) and reproduce its five experimental phases in the [portable research laboratory](tools/research/ashes_morphology/README.md).
+
 ## Historical and research material
 
 Do not mass-rename `docs/research/`, archived documents, validation reports, release notes, changelog entries, DOI metadata, or citations that refer to PET or PETRA as historically defined.
