@@ -46,8 +46,16 @@ Published GitHub artifacts:
 - [ASHES core 4.0.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.0)
 - [PETRA 0.1.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/petra-v0.1.0)
 
-As verified on 2026-12-28, neither distribution is published on PyPI.
-Use the published GitHub artifacts or a local checkout instead.
+Check the [GitHub releases](https://github.com/gcomneno/agnostic-shapes-core/releases)
+and the intended package index for actual artifact availability.
+
+For the coordinated 4.0.1 release, the corresponding PyPI installation
+commands, once those artifacts are available, are:
+
+```bash
+python -m pip install agnostic-shapes-core==4.0.1
+python -m pip install petra-interpretation==0.1.1
+```
 
 For development from this repository:
 
@@ -57,12 +65,10 @@ pip install -e ./packages/petra
 ```
 
 ASHES 4.0.0 and PETRA 0.1.0 have published GitHub release artifacts.
-The next coordinated ASHES release targets core 4.0.1 and PETRA 0.1.1.
+The coordinated ASHES 4.0.1 release distribution versions are core 4.0.1 and PETRA 0.1.1.
 
 See the [coordinated release contract](docs/releases/ashes-v4.0.1.md)
 and the [historical distribution contract](docs/releases/independent-distributions.md).
-
-The new versions remain unpublished candidates.
 
 A package version declared in source metadata does not prove that
 the corresponding artifact is published on a package index.

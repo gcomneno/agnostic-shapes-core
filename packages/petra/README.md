@@ -18,7 +18,7 @@ pip install -e .
 pip install -e ./packages/petra
 ```
 
-The next coordinated release candidate is `0.1.1`.
+The PETRA distribution version for the coordinated ASHES 4.0.1 release is `0.1.1`.
 
 Publication requires the gates defined in
 `../../docs/releases/ashes-v4.0.1.md`.
