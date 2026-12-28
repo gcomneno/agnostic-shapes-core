@@ -17,15 +17,21 @@ Do not duplicate SHAPES semantics in this file. When a structural semantic quest
 
 Historical PETRA research terminology must not be interpreted automatically as future PETRA interpretation semantics.
 
-## Independent project ownership
+## Unified project identity
 
-ASHES and PETRA remain independent active projects sharing this repository.
-COLLATZ is retired from active ownership; its historical research and provenance
-are preserved. STE remains a separate research consumer and does not define
-SHAPES or PETRA semantics. Retirement does not transfer COLLATZ semantics into
-SHAPES, PETRA, or STE. Follow
-`docs/architecture/0002-project-ownership-boundaries.md` for ownership and
-physical-extraction constraints.
+ASHES is the unified research and software project. SHAPES and Tensor
+View/STR constitute its interpretation-agnostic core; PETRA is its
+independently packaged prime/exponent interpretation component.
+
+Their semantic authorities and dependency boundaries remain separate.
+
+COLLATZ is retired; its historical research and provenance are preserved.
+STE remains a separate research consumer. Resolver remains a structural
+satellite. Their semantics do not become SHAPES or PETRA semantics.
+
+Follow `docs/architecture/0003-unified-ashes-project.md` for current project
+identity and the retained architectural boundaries. ADR 0002 is preserved
+as the preceding ownership decision.
 
 ## Core / interpretation boundary
 

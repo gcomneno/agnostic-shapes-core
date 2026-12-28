@@ -1,13 +1,17 @@
 
-# Agnostic SHAPES Core
+# ASHES — Agnostic SHAPES Core
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23161215.svg)](https://doi.org/10.5281/zenodo.23161215)
 
-**ASHES** is the informal nickname for the Agnostic SHAPES Core project.
+**ASHES** is the unified research and software project bringing together
+the interpretation-agnostic SHAPES structural core, Tensor View/STR,
+and the PETRA interpretation component.
 
-This repository hosts the interpretation-agnostic SHAPES structural core
-together with maintained pluggable interpretation layers and structural
-satellites.
+Its shared research identity does not merge their semantic contracts or
+distribution boundaries. The repository also hosts structural satellites
+and preserves the historical PET and PETRA research lineage.
+
+See [ADR 0003](docs/architecture/0003-unified-ashes-project.md).
 
 Its architecture is:
 
@@ -32,23 +36,18 @@ Other future interpretation layers may depend directly on SHAPES without dependi
 
 ## Distribution packages
 
-ASHES and PETRA are independently packaged in this repository.
+The SHAPES core and PETRA are independently packaged within ASHES.
 
 COLLATZ is retired from the active programme. Its package and CI entries have
-been removed; historical research and release-candidate documentation remain
-preserved. PETRA remains active and independent.
+been removed; historical research and release documentation remain preserved.
 
-Install the SHAPES structural core:
+Published GitHub artifacts:
 
-```bash
-pip install agnostic-shapes-core
-```
+- [ASHES core 4.0.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.0)
+- [PETRA 0.1.0](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/petra-v0.1.0)
 
-Install PETRA, which depends on a compatible ASHES release:
-
-```bash
-pip install petra-interpretation
-```
+As verified on 2026-12-28, neither distribution is published on PyPI.
+Use the published GitHub artifacts or a local checkout instead.
 
 For development from this repository:
 
@@ -57,8 +56,8 @@ pip install -e ".[dev]"
 pip install -e ./packages/petra
 ```
 
-ASHES 4.0.0 and PETRA 0.1.0 are candidate distribution versions.
-Their publication as independent releases is governed by
+ASHES 4.0.0 and PETRA 0.1.0 have published GitHub release artifacts.
+Their distribution and future publication gates are documented in
 [`docs/releases/independent-distributions.md`](docs/releases/independent-distributions.md).
 
 A package version declared in source metadata does not prove that

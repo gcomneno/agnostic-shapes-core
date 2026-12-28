@@ -1,10 +1,14 @@
 # PETRA
 
-Independent prime/exponent interpretation project over ASHES.
+Prime/exponent interpretation component of the unified ASHES project.
+
+PETRA retains independent packaging and semantic authority.
 
 PIP and LRPE belong to PETRA, not to the SHAPES structural core.
 
-The initial standalone distribution version is provisionally `0.1.0`.
+The initial independently packaged version, `0.1.0`, has a published
+[GitHub release](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/petra-v0.1.0).
+It was not available on PyPI at the 2026-12-28 consolidation baseline.
 It depends on `agnostic-shapes-core>=4.0.0,<5.0.0`.
 
 For local development from the repository root:
