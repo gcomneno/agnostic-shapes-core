@@ -57,8 +57,12 @@ pip install -e ./packages/petra
 ```
 
 ASHES 4.0.0 and PETRA 0.1.0 have published GitHub release artifacts.
-Their distribution and future publication gates are documented in
-[`docs/releases/independent-distributions.md`](docs/releases/independent-distributions.md).
+The next coordinated ASHES release targets core 4.0.1 and PETRA 0.1.1.
+
+See the [coordinated release contract](docs/releases/ashes-v4.0.1.md)
+and the [historical distribution contract](docs/releases/independent-distributions.md).
+
+The new versions remain unpublished candidates.
 
 A package version declared in source metadata does not prove that
 the corresponding artifact is published on a package index.

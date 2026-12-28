@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use the Agnostic SHAPES Core project in academic work, please cite it as below."
-title: "Agnostic SHAPES Core"
+message: "If you use the ASHES project in academic work, please cite it as below."
+title: "ASHES — Agnostic SHAPES Core"
 abstract: >
   Agnostic SHAPES Core is a structural framework for finite rooted non-plane
   forms. SHAPES provides the interpretation-agnostic carrier, structural
@@ -17,7 +17,7 @@ authors:
 repository-code: "https://github.com/gcomneno/agnostic-shapes-core"
 url: "https://github.com/gcomneno/agnostic-shapes-core"
 license: MIT
-version: 4.0.0
+version: 4.0.1
 keywords:
   - "SHAPES"
   - "agnostic structural core"

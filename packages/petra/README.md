@@ -18,8 +18,10 @@ pip install -e .
 pip install -e ./packages/petra
 ```
 
+The next coordinated release candidate is `0.1.1`.
+
 Publication requires the gates defined in
-`../../docs/releases/independent-distributions.md`.
+`../../docs/releases/ashes-v4.0.1.md`.
 
 Normative specification currently resides at:
 `../../docs/reference/PETRA.md`.
